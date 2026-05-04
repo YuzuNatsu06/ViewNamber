@@ -1,0 +1,22 @@
+#viewnamber-overlay-root .viewnamber-marker {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: var(--vn-size, 30px);
+  height: var(--vn-size, 30px);
+  border-radius: var(--vn-radius, 999px);
+  background: var(--vn-bg, #0b5fff);
+  color: var(--vn-color, #fff);
+  border: var(--vn-border-width, 2px) solid var(--vn-border-color, #fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 700 var(--vn-font-size, 14px)/1 system-ui, sans-serif;
+  transform: translate(-1000px, -1000px);
+  user-select: none;
+  cursor: grab;
+  box-sizing: border-box;
+}
+#viewnamber-overlay-root .viewnamber-marker:active {
+  cursor: grabbing;
+}

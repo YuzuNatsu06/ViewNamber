@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>ViewNamber Options</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; margin: 20px; max-width: 760px; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+      label { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+      input[type="number"] { width: 100px; }
+      textarea { width: 100%; min-height: 220px; margin-top: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .row { margin-top: 12px; display: flex; gap: 8px; }
+      .muted { color: #666; }
+    </style>
+  </head>
+  <body>
+    <h2>Marker Theme</h2>
+    <div class="grid">
+      <label>背景色 <input id="background" type="color" /></label>
+      <label>文字色 <input id="color" type="color" /></label>
+      <label>枠線色 <input id="borderColor" type="color" /></label>
+      <label>枠線太さ <input id="borderWidth" type="number" min="0" max="10" /></label>
+      <label>サイズ <input id="size" type="number" min="16" max="100" /></label>
+      <label>フォントサイズ <input id="fontSize" type="number" min="10" max="40" /></label>
+      <label>角丸 <input id="borderRadius" type="number" min="0" max="999" /></label>
+      <label>Z-Index <input id="zIndex" type="number" min="1" max="2147483647" /></label>
+    </div>
+    <div class="row">
+      <button id="saveTheme">保存</button>
+      <button id="exportJson">Export JSON</button>
+      <button id="importJson">Import JSON</button>
+    </div>
+    <p class="muted">JSONを貼り付けてImportできます。Exportで現在の設定と採番データを出力します。</p>
+    <textarea id="jsonArea" spellcheck="false"></textarea>
+    <script src="options.js"></script>
+  </body>
+</html>

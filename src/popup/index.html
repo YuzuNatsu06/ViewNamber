@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>ViewNamber</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; margin: 12px; min-width: 260px; }
+      .row { display: flex; justify-content: space-between; margin: 8px 0; }
+      button { width: 100%; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <div class="row"><strong>Enabled</strong><input id="enabled" type="checkbox" /></div>
+    <div class="row"><span>URL Key</span><code id="urlKey"></code></div>
+    <div class="row"><span>Next Number</span><strong id="next">-</strong></div>
+    <div class="row"><span>Markers</span><strong id="count">-</strong></div>
+    <button id="openOptions">デザイン/JSON設定を開く</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
